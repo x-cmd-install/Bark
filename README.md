@@ -14,11 +14,11 @@ x install Bark
 
 ## Code insight
 
-Total: **14,111** lines of code across **232** files in the top 5 languages.
+Total: **14,112** lines of code across **232** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Swift | 11,796 | 1,517 | 1,910 | 160 |
+| Swift | 11,797 | 1,518 | 1,909 | 160 |
 | Json | 2,102 | 0 | 0 | 68 |
 | Python | 167 | 16 | 43 | 1 |
 | Svg | 24 | 0 | 0 | 2 |
@@ -32,22 +32,22 @@ Total: **14,111** lines of code across **232** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,653 · **Forks**: 774 · **Open issues**: 333 · **Contributors**: 25
+- **Stars**: 9,663 · **Forks**: 774 · **Open issues**: 333 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 35 · **Open PRs**: 1 · **Closed issues**: 325 · **Open issues**: 8 · **Commits**: 645
+- **Releases**: 0 · **Merged PRs**: 35 · **Open PRs**: 0 · **Closed issues**: 327 · **Open issues**: 6 · **Commits**: 646
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 3 | 1 | 2 | 5 | 10 |
-| last60d | 2026-10-01 | 0 | 6 | 1 | 3 | 5 | 19 |
-| 90d | 2026-09-01 | 0 | 6 | 1 | 7 | 5 | 38 |
-| last180d | 2026-06-03 | 0 | 9 | 1 | 14 | 7 | 55 |
-| 360d | 2025-12-05 | 0 | 10 | 1 | 34 | 7 | 110 |
-| last720d | 2024-12-10 | 0 | 17 | 1 | 93 | 7 | 257 |
+| 30d | 2026-11-01 | 0 | 3 | 0 | 4 | 3 | 11 |
+| last60d | 2026-10-02 | 0 | 6 | 0 | 5 | 3 | 20 |
+| 90d | 2026-09-02 | 0 | 6 | 0 | 9 | 3 | 39 |
+| last180d | 2026-06-04 | 0 | 9 | 0 | 16 | 5 | 56 |
+| 360d | 2025-12-06 | 0 | 10 | 0 | 36 | 5 | 111 |
+| last720d | 2024-12-11 | 0 | 17 | 0 | 94 | 5 | 258 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for Bark lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:21:20Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:07:59Z._
