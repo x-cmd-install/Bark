@@ -2,96 +2,96 @@ about:
   description: "Bark is an iOS App which allows you to push custom notifications to your iPhone"
   license: MIT
   homepage: https://bark.day.app
-  head: fffe638
+  head: f8d36e4
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:07:53Z
+  collectedAt: 2026-12-02T22:19:38Z
 timeline:
   created: 2018-03-07
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 9663
-  watcher: 39
-  fork: 774
+  star: 9677
+  watcher: 40
+  fork: 775
   release: 0
   contributor: 25
   pullRequest: 52
   issue: 333
 language:
-  Swift: 522874
+  Swift: 523870
   Python: 9233
   Ruby: 3859
-totalBytes: 535966
+totalBytes: 536962
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 3
     openPR: 0
     closedIssue: 4
     openIssue: 3
-    commit: 11
+    commit: 15
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 6
     openPR: 0
     closedIssue: 5
     openIssue: 3
-    commit: 20
+    commit: 24
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 6
     openPR: 0
     closedIssue: 9
     openIssue: 3
-    commit: 39
+    commit: 43
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
     mergedPR: 9
     openPR: 0
     closedIssue: 16
     openIssue: 5
-    commit: 56
+    commit: 60
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 10
     openPR: 0
     closedIssue: 36
     openIssue: 5
-    commit: 111
+    commit: 115
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
     mergedPR: 17
     openPR: 0
     closedIssue: 94
     openIssue: 5
-    commit: 258
+    commit: 254
 total:
   release: 0
   mergedPR: 35
   openPR: 0
   closedIssue: 327
   openIssue: 6
-  commit: 646
+  commit: 650
 ---
 path: /home/runner/.x-repo/github.com/Finb/Bark
-collectedAt: 2026-12-01T16:07:54Z
+collectedAt: 2026-12-02T22:19:41Z
 loc:
   Swift:
-    code: 11797
+    code: 11824
     comments: 1518
-    blanks: 1909
-    files: 160
+    blanks: 1913
+    files: 161
   Json:
     code: 2102
     comments: 0
@@ -118,9 +118,9 @@ loc:
     blanks: 298
     files: 30
 total:
-  code: 14156
+  code: 14183
   comments: 2954
-  blanks: 2257
-  files: 262
+  blanks: 2261
+  files: 263
 ---
 
