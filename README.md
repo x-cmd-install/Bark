@@ -32,7 +32,7 @@ Total: **14,305** lines of code across **234** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,829 · **Forks**: 792 · **Open issues**: 338 · **Contributors**: 25
+- **Stars**: 9,837 · **Forks**: 792 · **Open issues**: 338 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -42,12 +42,12 @@ Total: **14,305** lines of code across **234** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 3 | 6 | 3 | 17 |
-| last60d | 2026-10-25 | 0 | 4 | 3 | 8 | 4 | 29 |
-| 90d | 2026-09-25 | 0 | 6 | 3 | 12 | 4 | 37 |
-| last180d | 2026-06-27 | 0 | 9 | 3 | 19 | 5 | 67 |
-| 360d | 2025-12-29 | 0 | 10 | 3 | 37 | 6 | 114 |
-| last720d | 2025-01-03 | 0 | 16 | 3 | 88 | 6 | 237 |
+| 30d | 2026-11-25 | 0 | 0 | 3 | 6 | 2 | 17 |
+| last60d | 2026-10-26 | 0 | 4 | 3 | 8 | 4 | 29 |
+| 90d | 2026-09-26 | 0 | 6 | 3 | 12 | 4 | 37 |
+| last180d | 2026-06-28 | 0 | 9 | 3 | 19 | 5 | 67 |
+| 360d | 2025-12-30 | 0 | 10 | 3 | 37 | 6 | 114 |
+| last720d | 2025-01-04 | 0 | 16 | 3 | 88 | 6 | 237 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for Bark lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:56:01Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:47:35Z._
